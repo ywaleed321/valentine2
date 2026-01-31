@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Valentine ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 500px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+    .heart {
+      font-size: 3rem;
+      animation: beat 1.2s infinite;
+      margin: 20px 0;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    .love-btn {
+      background: white;
+      color: #ff5e8e;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .love-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Happy Valentine’s Day, Manar</h1>
+    <div class="heart">❤️</div>
+    <p>
+      From the moment you came into my life, everything became warmer,
+      brighter, and more beautiful. You are not just my love,
+      you are my best friend, my safe place, and my favorite person.
+    </p>
+    <p>
+      I love you more than words can explain, more than distance can separate,
+      and more than time can ever change.
+    </p>
+    <button class="love-btn" onclick="openHeart()">Open My Heart ❤️</button>
+    <footer>
+      Forever yours 💌
+    </footer>
+  </div>
+  <script>
+    function openHeart() {
+      window.location.href = "heart.html";
+    }
+  </script>
+</body>
+</html>
